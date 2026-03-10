@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #f5c518;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.controls button:hover {
+  background-color: #e0b000;
+}
+
+#notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+}
+
+.note {
+  background-color: #ffff88;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 220px;
+  min-height: 180px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+}
+
+.note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.note-header input[type="text"] {
+  font-weight: bold;
+  font-size: 14px;
+  width: 70%;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: #333;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #888;
+  padding: 0 4px;
+}
+
+.delete-btn:hover {
+  color: red;
+}
+
+.note textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  color: #333;
+  width: 100%;
+  min-height: 120px;
+}
+
+.note-footer {
+  font-size: 11px;
+  color: #999;
+  text-align: right;
+  margin-top: 6px;
+}
